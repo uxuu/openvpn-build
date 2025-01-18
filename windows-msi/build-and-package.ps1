@@ -40,8 +40,8 @@ if ((Test-Path "${PSScriptRoot}/build-and-package-env.ps1") -ne $True) {
     . "${PSScriptRoot}/build-and-package-env.ps1"
 }
 
-if ($sign -And -not($Env:SigningCertificateFile)) {
-    Write-Host "ERROR: signing requested but Env:SigningCertificateFile not set"
+if ($sign -And -not($Env:ManifestCertificateThumbprint)) {
+    Write-Host "ERROR: signing requested but Env:ManifestCertificateThumbprint not set"
     exit 1
 }
 
@@ -91,14 +91,14 @@ if ($arch -ne "all") {
 $ovpn_arch | ForEach-Object  {
 	$platform = $_
     Write-Host "Building openvpn ${platform}"
-    Set-Location "${basedir}\src\openvpn"
+    Set-Location "${basedir}\openvpn"
     # VCPKG_HOST_TRIPLET required to use host tools like pkgconf
     & "$Env:CMAKE" --preset "win-${platform}-release"
     & "$Env:CMAKE" --build --preset "win-${platform}-release"
 
     ### Sign binaries
     if ($sign) {
-        Set-Location "${basedir}\windows-msi"
+        Set-Location "${basedir}\openvpn-build\windows-msi"
         $Env:SignArch = $platform
         if ($platform -ne "amd64") {
             $Env:SignArchAlt = $platform
