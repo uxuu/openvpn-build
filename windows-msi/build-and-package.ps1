@@ -40,8 +40,8 @@ if ((Test-Path "${PSScriptRoot}/build-and-package-env.ps1") -ne $True) {
     . "${PSScriptRoot}/build-and-package-env.ps1"
 }
 
-if ($sign -And -not($Env:SigningCertificateFile)) {
-    Write-Host "ERROR: signing requested but Env:SigningCertificateFile not set"
+if ($sign -And -not($Env:ManifestCertificateThumbprint)) {
+    Write-Host "ERROR: signing requested but Env:ManifestCertificateThumbprint not set"
     exit 1
 }
 
