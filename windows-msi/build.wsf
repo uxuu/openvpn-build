@@ -45,7 +45,7 @@ clean	Cleans intermediate and output files</example>
 
             // Folders
             var
-                souiPath       = WScript.CreateObject("WScript.Shell").Environment("Process").Item("SOUI4PATH"),
+                souiPath       = WScript.CreateObject("WScript.Shell").Environment("Process").Item("SOUI_PATH"),
                 rootPath       = "..",
                 depsPath       = BuildPath("..", ".."),
                 buildPath      = "tmp",
@@ -58,7 +58,7 @@ clean	Cleans intermediate and output files</example>
             var platformInfo = {
                 "x86": {
                     "buildPath": BuildPath(buildPath, "x86"),
-                    "souiPath": BuildPath(souiPath, "bin"),
+                    "souiPath": BuildPath(souiPath, "cmake-build-x86-release\\bin\\release"),
                     "openVPNBinPath": BuildPath(depsPath, "openvpn", "out", "build", "win-x86-release", "Release"),
                     "openVPNMsiCAPath": BuildPath(depsPath, "openvpn", "out", "build", "win-x86-release", "src", "openvpnmsica", "Release"),
                     "openVPNServPath": BuildPath(depsPath, "openvpn", "out", "build", "win-x86-release", "src", "openvpnserv", "Release"),
@@ -78,7 +78,7 @@ clean	Cleans intermediate and output files</example>
 
                 "amd64": {
                     "buildPath": BuildPath(buildPath, "amd64"),
-                    "souiPath": BuildPath(souiPath, "bin-x64"),
+                    "souiPath": BuildPath(souiPath, "cmake-build-x64-release\\bin\\release"),
                     "openVPNBinPath": BuildPath(depsPath, "openvpn", "out", "build", "win-amd64-release", "Release"),
                     "openVPNMsiCAPath": BuildPath(depsPath, "openvpn", "out", "build", "win-amd64-release", "src", "openvpnmsica", "Release"),
                     "openVPNServPath": BuildPath(depsPath, "openvpn", "out", "build", "win-amd64-release", "src", "openvpnserv", "Release"),
@@ -98,7 +98,7 @@ clean	Cleans intermediate and output files</example>
 
                 "arm64": {
                     "buildPath": BuildPath(buildPath, "arm64"),
-                    "souiPath": BuildPath(souiPath, "bin-arm64"),
+                    "souiPath": BuildPath(souiPath, "cmake-build-arm64-release\\bin\\release"),
                     "openVPNBinPath": BuildPath(depsPath, "openvpn", "out", "build", "win-arm64-release", "Release"),
                     "openVPNMsiCAPath": BuildPath(depsPath, "openvpn", "out", "build", "win-arm64-release", "src", "openvpnmsica", "Release"),
                     "openVPNServPath": BuildPath(depsPath, "openvpn", "out", "build", "win-arm64-release", "src", "openvpnserv", "Release"),
@@ -298,7 +298,7 @@ clean	Cleans intermediate and output files</example>
                                 BuildPath(p.souiPath, "render-d2d.dll"),
                                 BuildPath(p.souiPath, "render-gdi.dll"),
                                 BuildPath(p.souiPath, "render-skia.dll"),
-                                BuildPath(p.souiPath, "imgdecoder-png.dll"),
+                                //BuildPath(p.souiPath, "imgdecoder-png.dll"),
                                 BuildPath(p.souiPath, "imgdecoder-stb.dll"),
                                 BuildPath(p.souiPath, "imgdecoder-wic.dll"),
                                 BuildPath(p.souiPath, "imgdecoder-gdip.dll"),
