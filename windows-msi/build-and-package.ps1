@@ -100,11 +100,6 @@ $ovpn_arch | ForEach-Object  {
         } else {
             $Env:SignArchAlt = "x64"
         }
-		if ($platform -ne "x86") {
-			$Env:SignArchBin = "bin-$Env:SignArchAlt"
-		} else {
-			$Env:SignArchBin = "bin"
-		}
         & .\sign-openvpn.bat
     } else {
         Write-Host "Skip signing binaries"

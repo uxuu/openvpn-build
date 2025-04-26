@@ -670,7 +670,7 @@
                         <RemoveFile Id="nsis.openvpn.bin.render_d2d.dll" Property="NSIS.OPENVPN.BIN" Name="render-d2d.dll" On="install"/>
                         <RemoveFile Id="nsis.openvpn.bin.render_gdi.dll" Property="NSIS.OPENVPN.BIN" Name="render-gdi.dll" On="install"/>
                         <RemoveFile Id="nsis.openvpn.bin.render_skia.dll" Property="NSIS.OPENVPN.BIN" Name="render-skia.dll" On="install"/>
-                        <RemoveFile Id="nsis.openvpn.bin.imgdecoder_png.dll" Property="NSIS.OPENVPN.BIN" Name="imgdecoder-png.dll" On="install"/>
+                        <!--<RemoveFile Id="nsis.openvpn.bin.imgdecoder_png.dll" Property="NSIS.OPENVPN.BIN" Name="imgdecoder-png.dll" On="install"/>-->
                         <RemoveFile Id="nsis.openvpn.bin.imgdecoder_stb.dll" Property="NSIS.OPENVPN.BIN" Name="imgdecoder-stb.dll" On="install"/>
                         <RemoveFile Id="nsis.openvpn.bin.imgdecoder_wic.dll" Property="NSIS.OPENVPN.BIN" Name="imgdecoder-wic.dll" On="install"/>
                         <RemoveFile Id="nsis.openvpn.bin.imgdecoder_gdip.dll" Property="NSIS.OPENVPN.BIN" Name="imgdecoder-gdip.dll" On="install"/>
@@ -721,7 +721,7 @@
                         <RemoveFile Id="nsis.x86.openvpn.bin.render_d2d.dll" Property="NSIS.OPENVPN.X86.BIN" Name="render-d2d.dll" On="install"/>
                         <RemoveFile Id="nsis.x86.openvpn.bin.render_gdi.dll" Property="NSIS.OPENVPN.X86.BIN" Name="render-gdi.dll" On="install"/>
                         <RemoveFile Id="nsis.x86.openvpn.bin.render_skia.dll" Property="NSIS.OPENVPN.X86.BIN" Name="render-skia.dll" On="install"/>
-                        <RemoveFile Id="nsis.x86.openvpn.bin.imgdecoder_png.dll" Property="NSIS.OPENVPN.X86.BIN" Name="imgdecoder-png.dll" On="install"/>
+                        <!--<RemoveFile Id="nsis.x86.openvpn.bin.imgdecoder_png.dll" Property="NSIS.OPENVPN.X86.BIN" Name="imgdecoder-png.dll" On="install"/>-->
                         <RemoveFile Id="nsis.x86.openvpn.bin.imgdecoder_stb.dll" Property="NSIS.OPENVPN.X86.BIN" Name="imgdecoder-stb.dll" On="install"/>
                         <RemoveFile Id="nsis.x86.openvpn.bin.imgdecoder_wic.dll" Property="NSIS.OPENVPN.X86.BIN" Name="imgdecoder-wic.dll" On="install"/>
                         <RemoveFile Id="nsis.x86.openvpn.bin.imgdecoder_gdip.dll" Property="NSIS.OPENVPN.X86.BIN" Name="imgdecoder-gdip.dll" On="install"/>
@@ -817,9 +817,9 @@
                         <Component Id="bin.render_skia.dll" Guid="{28E382DC-AC0A-4145-A3D5-899DBD5EC05D}">
                             <File Id="bin.render_skia.dll" Name="render-skia.dll" Source="!(bindpath.souibin)render-skia.dll"/>
                         </Component>
-                        <Component Id="bin.imgdecoder_png.dll" Guid="{8138F08F-8A26-44F3-A464-660D7F937586}">
+                        <!--<Component Id="bin.imgdecoder_png.dll" Guid="{8138F08F-8A26-44F3-A464-660D7F937586}">
                             <File Id="bin.imgdecoder_png.dll" Name="imgdecoder-png.dll" Source="!(bindpath.souibin)imgdecoder-png.dll"/>
-                        </Component>
+                        </Component>-->
                         <Component Id="bin.imgdecoder_stb.dll" Guid="{D80761FB-3A37-4B13-9BAA-DC34C45BBA02}">
                             <File Id="bin.imgdecoder_stb.dll" Name="imgdecoder-stb.dll" Source="!(bindpath.souibin)imgdecoder-stb.dll"/>
                         </Component>
@@ -1705,7 +1705,7 @@
                 <ComponentRef Id="bin.render_d2d.dll"/>
                 <ComponentRef Id="bin.render_gdi.dll"/>
                 <ComponentRef Id="bin.render_skia.dll"/>
-                <ComponentRef Id="bin.imgdecoder_png.dll"/>
+                <!--<ComponentRef Id="bin.imgdecoder_png.dll"/>-->
                 <ComponentRef Id="bin.imgdecoder_stb.dll"/>
                 <ComponentRef Id="bin.imgdecoder_wic.dll"/>
                 <ComponentRef Id="bin.imgdecoder_gdip.dll"/>
