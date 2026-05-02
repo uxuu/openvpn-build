@@ -56,6 +56,7 @@ function Builder()
         case   437: this.cpOEMMime = "cp437"       ; break;
         case   850: this.cpOEMMime = "ibm850"      ; break;
         case   852: this.cpOEMMime = "ibm852"      ; break;
+        case   936: this.cpOEMMime = "gb2312"      ; break;
         case  1250: this.cpOEMMime = "windows-1250"; break;
         case  1251: this.cpOEMMime = "windows-1251"; break;
         case 65001: this.cpOEMMime = "utf-8"       ; break;
